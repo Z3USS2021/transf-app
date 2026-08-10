@@ -105,7 +105,7 @@ const ctrl = {
             ['Caída Tensión Primaria (ΔV1)', fR(core.dV1), fP(core.dV1), 'I1 * Z1'],
             ['Caída Tensión Sec. Ref. (ΔV2\')', fR(core.dV2), fP(core.dV2), 'I2_ref * Z2_ref'],
 
-            ["--- POTENCIAS Y PÉRDIDAS (MODELO PDF) ---", "", "", ""],
+            ["--- POTENCIAS Y PÉRDIDAS ---", "", "", ""],
             ['Potencia de Salida (Pout)', core.P_out.toFixed(2) + ' W', '-', 'S_nom * k * FP'],
             ['Pérdidas Núcleo (Pfe)', core.P_core_loss.toFixed(2) + ' W', '-', 'Poc (Fijas)'],
             ['Pérdidas Cobre (Pcu)', core.P_cu_loss.toFixed(2) + ' W', '-', 'k² * Psc_nom'],
