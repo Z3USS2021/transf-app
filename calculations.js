@@ -111,6 +111,16 @@ class TransformerCore {
         const P_out_max = (this.S_nom * this.k_max_eff) * pf;
         this.max_efficiency = (P_out_max / (P_out_max + 2 * this.P_core)) * 100;
 
+        // Dentro de solveFullCircuit, al final:
+// ... (cálculos anteriores de Efficiency)
+
+// Calcular el ángulo entre V_in e I_in
+const theta_v = this.V_in.phase;
+const theta_i = this.I_in.phase;
+const diff_fase_rad = (theta_v - theta_i) * Math.PI / 180;
+
+this.PF_in = Math.cos(diff_fase_rad);
+
         this.log("--- PASO 6: RESOLUCIÓN CIRCUITO COMPLETO ---");
         this.log(`V_entrada = ${this.V_in.formatMatlab()} V`);
         this.log(`I_entrada = ${this.I_in.formatMatlab()} A`);

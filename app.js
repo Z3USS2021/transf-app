@@ -63,6 +63,7 @@ const ctrl = {
 
         const data = [
             ['Voltaje Entrada (V1)', fmtRect(core.V_in), fmtPol(core.V_in), 'V_in = E + I_in * Z1'],
+            ['FP de Entrada', core.PF_in.toFixed(4), '-', 'cos(θV_in - θI_in)'],
             ['Voltaje Salida Ref.', fmtRect(core.V_out), fmtPol(core.V_out), sVout],
             ['Corriente Entrada (I1)', fmtRect(core.I_in), fmtPol(core.I_in), 'I1 = I2_ref + I0'],
             ['Corriente Salida Ref.', fmtRect(core.I_out), fmtPol(core.I_out), sIout],
