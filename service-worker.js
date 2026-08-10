@@ -1,18 +1,5 @@
-const CACHE_NAME = 'transf-v1';
-const assets = [
-  './',
-  './index.html',
-  './styles.css',
-  './complex.js',
-  './calculations.js',
-  './app.js',
-  './manifest.json'
-];
-
+const CACHE = 'v2';
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(assets)));
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html', './styles.css', './app.js', './complex.js', './calculations.js'])));
 });
-
-self.addEventListener('fetch', e => {
-  e.respondWith(caches.match(e.request).then(res => res || fetch(e.request)));
-});
+self.addEventListener('fetch', e => e.respondWith(caches.match(e.request).then(r => r || fetch(e.request))));

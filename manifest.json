@@ -1,15 +1,9 @@
 {
-  "name": "Transformer Calculator",
+  "name": "TransformerCore App",
   "short_name": "TransfCalc",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#f2f2f7",
   "theme_color": "#007aff",
-  "icons": [
-    {
-      "src": "https://cdn-icons-png.flaticon.com/512/3103/3103309.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
+  "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/3103/3103309.png", "sizes": "512x512", "type": "image/png" }]
 }
